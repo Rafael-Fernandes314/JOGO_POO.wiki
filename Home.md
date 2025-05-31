@@ -1,4 +1,4 @@
-# Documentação do Projeto: Herdeiros do Fim em Python com Pygame
+# Documentação do Projeto: Herdeiros do Fim — Python com Pygame
 
 ## 1. Visão Geral
 
