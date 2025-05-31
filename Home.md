@@ -1,4 +1,4 @@
-# Documentação do Projeto: em Python com Pygame
+# Documentação do Projeto: Herdeiros do Fim em Python com Pygame
 
 ## 1. Visão Geral
 
@@ -9,9 +9,9 @@
 
 ## 2. Descrição Detalhada do Projeto:
 
-**O que é (nome do jogo)?**
+**O que é Herdeiros do Fim?**
 
-O (nome do jogo) é um jogo de aventura RPG feito em 2025 por Rafael Fernandes e Michel Jackson, onde você controla um personagem num mundo cheio de fases, inimigos, pessoas, e seu objetivo é encontrar artefatos espalhados pelo mundo, enquanto explora as mecânicas do jogo.
+Herdeiros do Fim é um jogo de aventura RPG feito em 2025 por Rafael Fernandes e Michel Jackson, onde você controla personagens num mundo cheio de fases, inimigos, pessoas, e a sua missão é encontrar artefatos espalhados pelo mundo, derrota inimigos, enquanto explora as mecânicas do jogo.
 
 ### 2.1 Funcionalidades Principais
 
@@ -22,10 +22,9 @@ O (nome do jogo) é um jogo de aventura RPG feito em 2025 por Rafael Fernandes e
     - Aumento de dificuldade por nível.
 
 * **Interface Gráfica:**  
-    - Telas de início//game over/seleção de personagem.
+    - Telas de início/game over/seleção de personagem.
     - Sistema de pontuação, poderes e fase.
     - Detecção de colisões.
-    - Aumento de dificuldade por nível.
 
 * **Extras:**  
     - Efeitos sonoros e música (Dano, ataque, mudança de fase, etc).
