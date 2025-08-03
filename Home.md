@@ -23,24 +23,22 @@ Herdeiros do Fim é um jogo de aventura em estilo RPG, desenvolvido em 2025 por 
 
 * **Interface Gráfica:**  
     - Telas de início, game over e seleção de personagem.
-    - Sistema de pontuação, poderes e fases.
+    - Sistema de pontuação, vida e fases.
     - Detecção de colisões.
 
 * **Extras:**  
-    - Efeitos sonoros e música (Para dano, ataque, mudança de fase, etc).
+    - Efeitos sonoros, textos, e música (Para dano, ataque, mudança de fase, etc).
 
 ### 2.2 Arquitetura do Código:
 
 ```
 Scripts/
 ├── main.py            # Ponto de entrada (inicialização do jogo)
-├── jogo.py            # Lógica principal (estado do jogo, loop principal)
+├── fase1.py           # Lógica principal (estado do jogo, loop principal)
 ├── player.py          # Definição do personagem principal (sprite, movimentação, combate)
 ├── enemy.py           # Lógica dos inimigos e monstros
 ├── npc.py             # Personagens não jogáveis (NPCs)
-├── UI/                # Interface do usuário
-│   ├── tela.py        # Renderização gráfica com Pygame
-│   └── sounds.py      # Gerenciamento de áudio
+├── menu.py            # Menu inicial do jogo.
 └── Utils/             # Utilitários
     ├── config.py      # Constantes (cores, tamanhos, etc)
 ```
@@ -57,14 +55,14 @@ Scripts/
 
 * Implementação de HUD (vida, moedas, poderes)
 * Inimigos simples (movimentação, dano básico)
-* Sistema de combate inicial (ataque, dano, game over)
+* Efeitos sonoros e música ambiente
 
 ### Etapa 3: Design de Fases (Semana 7-9):
 
 * Criação e ajustes de fases (layout, obstáculos)
 * Transições entre áreas
-* Efeitos sonoros e música ambiente
 * Primeiros ajustes de colisões
+* Sistema de combate inicial (ataque, dano, game over)
 
 ### Etapa 4: Interações (Semana 10-12):
 
