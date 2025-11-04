@@ -53,57 +53,44 @@ Scripts/
 
 ### Etapa 2: Lógica do Jogo (Semana 4-6):
 
-* Implementação de HUD (vida, moedas, poderes)
-* Inimigos simples (movimentação, dano básico)
-* Efeitos sonoros e música ambiente
+* Implementação de HUD (vida, fundo, sprites)
+* Inimigos simples (movimentação e dano básico)
+* Ajustes de colisões
+* Tela de menu
 
 ### Etapa 3: Design de Fases (Semana 7-9):
 
-* Criação e ajustes de fases (layout, obstáculos)
-* Transições entre áreas
-* Primeiros ajustes de colisões
-* Sistema de combate inicial (ataque, dano, game over)
+* Criação e ajustes de fases (Fases 2 e 3)
+* Sistema de combate inicial (Dano e game over)
 
 ### Etapa 4: Interações (Semana 10-12):
 
-* Implementação de NPCs com sistema de diálogo
-* Aprimoramento da IA dos inimigos
+* Transições entre áreas
 * Correções de bugs
-* Checkpoints e sistema de salvamento
 
 ### Etapa 5: Combate Avançado (Semana 13-15):
 
-* Adição de habilidades e ataques especiais
 * Sistema de colisão aprimorado
-* Criação de pelo menos um chefão com mecânicas únicas
-* Feedback visual no combate (efeitos, partículas)
+* Criação de inimigos com habilidades diferentes.
+* Sprites de inimigos variados.
 
 ### Etapa 6: Interface e Acessos (Semana 16-18):
 
-* Tela de menu, opções e créditos
-* Implementação de outros personagens jogáveis com mecânicas distintas
-* Comando de voz (“SAIR” para fechar o jogo)
-* Inclusão de Easter Egg
+* Aprimoração do combate (Ataque em geral)
+* Ajustes de dificuldade
 
 ### Etapa 7: Polimento (Semana 19-21):
 
-* Melhorias na interface e fluidez geral
-* Aprimoramento gráfico e de performance (renderização, efeitos)
-* Ajustes de dificuldade
-* Polimento de transições, diálogos e HUD
+* Cutscenes
+* Comando de voz ("SAIR" para fechar o jogo)
+* Fases restantes
 
 ### Etapa 8: Testes e Ajustes (Semana 22-24):
 
-* Testes com jogadores (usabilidade, bugs, sugestões)
-* Coleta e análise de feedback
-* Correções prioritárias
-* Ajustes baseados em testes (mecânicas, balanceamento)
-
-### Etapa 9: Finalização (Semana 25-26):
-
+* Inclusão de Easter Egg
 * Correções finais
-* Organização completa do projeto (scripts, arte, documentação)
-* Geração do arquivo final e entrega
+* Testes com jogadores (usabilidade, bugs, sugestões)
+* Ajustes baseados em testes (mecânicas, balanceamento)
 
 ## 4. Requisitos técnicos
 
